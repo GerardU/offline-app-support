@@ -1,24 +1,111 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BagMosaic — Privacy information</title><link rel="stylesheet" href="../style.css"></head>
-<body><main>
-<h1>BagMosaic — Privacy information</h1>
-<nav aria-label="Support pages"><a href="./">Support</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="../">All apps</a></nav>
-<p class="notice">Privacy information for BagMosaic 1.0, updated 17 October 2026.</p>
-<h2>Your packing data</h2>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BagMosaic — Privacy policy</title>
+<style>
+:root{color-scheme:light dark;--text:#20252a;--sub:#4c565d;--paper:#fff;--line:#d6dde0;--accent:#155e52;--tint:#e8f4ee}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--paper);font:1.0625rem/1.61 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+main{width:min(100%,48rem);padding:clamp(1rem,5vw,2.1rem);margin:auto}
+header{margin-bottom:1.5rem}
+.brand,footer{font-weight:620;font-size:.88rem;color:var(--sub)}
+nav,.refs{display:flex;align-items:center;gap:.45rem 1.1rem;flex-wrap:wrap}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:.07em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+nav a,.refs a{display:inline-flex;align-items:center;min-height:44px}
+nav a[aria-current]{color:var(--text);font-weight:680}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.2rem);letter-spacing:-.04em;margin:.4rem 0 1.05rem}
+h2{font-size:1.7rem;margin:0 0 .45rem;letter-spacing:-.025em}
+h3{font-size:1.27rem;margin:1.55rem 0 .5rem;letter-spacing:-.01em}
+p{margin:.5rem 0 .85rem}
+section{padding:1.75rem 0 2.8rem;border-top:1px solid var(--line);scroll-margin-top:.4rem}
+small{font-size:.875rem;line-height:1.5;color:var(--sub)}
+.lang{background:var(--tint);padding:.25rem .9rem;border-radius:.5rem;gap:.3rem 1.45rem}
+.pages{font-size:.96rem}
+.refs{margin:1rem 0;font-size:.94rem}
+.mail{font-weight:620}
+footer{padding:1rem 0 1.5rem;border-top:1px solid var(--line)}
+@media(prefers-color-scheme:dark){:root{--text:#f2f4f4;--sub:#ced8e2;--paper:#171b20;--line:#46515b;--accent:#a9d8ff;--tint:#213448}}
+@media print{nav,.lang,.refs a[href^="#"]{display:none}section{break-before:page}section:first-of-type{break-before:auto}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body>
+<main id="top">
+<header>
+<div class="brand">Mosart Games</div>
+<h1>BagMosaic</h1>
+<nav class="lang" aria-label="Languages"><a href="#en" lang="en">English</a><a href="#es" lang="es">Español</a><a href="#ca" lang="ca">Català</a></nav>
+</header>
+<section id="en" lang="en" aria-labelledby="heading-en">
+<h2 id="heading-en">Privacy policy</h2>
+<small>28 December 2026</small>
+<nav class="pages" aria-label="Pages"><a href="index.html#en">Support</a><a href="privacy.html#en" aria-current="page">Privacy policy</a><a href="terms.html#en">Terms of use</a></nav>
+
+<h3>Your packing data</h3>
 <p>BagMosaic stores trip names and dates, travelers, bags, packing items, personal templates and preferences in a local database on your device. The app does not upload this packing content to Mosart Games or RevenueCat. It has no app account, advertising SDK, behavior-analytics SDK or app-level cloud synchronization. The app does not request location, contacts, photo-library or notification access.</p>
-<h2>Purchases and technical information</h2>
-<p>Apple App Store or Google Play processes the optional lifetime purchase for its platform. RevenueCat verifies purchases and provides purchase status to unlock Pro. RevenueCat receives purchase history and an automatically generated app-user identifier. On iOS, its SDK also sends Apple’s vendor device identifier. Commerce service requests include app and SDK versions, device model, operating-system version, language/locale and store information. Network services receive connection information such as an IP address. Commerce requests can occur at launch even when you have not purchased Pro.</p>
+<h3>Purchases and technical information</h3>
+<p>Apple App Store or Google Play processes the optional lifetime purchase for its platform. RevenueCat verifies purchases and provides purchase status to unlock Pro. RevenueCat receives purchase history and an automatically generated app-user identifier. On iOS, its SDK also sends Apple’s vendor device identifier when available. Commerce service requests include app and SDK versions, device model, operating-system version, language/locale and store information. Network services receive connection information such as an IP address. Commerce requests can occur at launch even when you have not purchased Pro.</p>
 <p>This information supports purchase verification, entitlement delivery, fraud prevention and commerce reporting. BagMosaic does not provide traveler names, trip details, your email address or a store account password to RevenueCat. It does not use these requests for targeted advertising or cross-app advertising tracking. We do not receive your payment-card details.</p>
 <p>Read <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>, <a href="https://policies.google.com/privacy">Google’s privacy policy</a>, <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a> and <a href="https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy">RevenueCat’s app privacy guidance</a> for their roles. Removing local app data does not erase the store’s transaction records or RevenueCat’s purchase records.</p>
-<h2>Export, deletion and retention</h2>
-<p>Export a JSON backup from Trips → Settings → Backup. On Android, Save backup to device writes a JSON file in the folder you select using the system picker. Sharing or printing a backup/checklist sends it only to the destination you choose through your device’s native sharing or printing tools. Those destinations may have their own privacy practices. The app removes temporary export files after the share or print operation finishes; copies you save elsewhere remain under your control.</p>
-<p>Import creates a local safety copy before replacing your database. The app retains up to three pre-import safety copies. Trips → Settings → Delete all data clears the current database content and these safety copies after confirmation. Individual trip deletion does not remove a prior safety copy or an exported file. Operating-system device backups may retain app data according to your device settings. Delete exported copies and device backups separately if needed.</p>
-<h2 id="request-deletion">Request deletion of support or commerce records</h2>
+<h3>Export, deletion and retention</h3>
+<p>Export a JSON backup from Trips → Settings → Backup &amp; restore. On Android, Save backup to device writes a JSON file in the folder you select using the system picker. Sharing or printing a backup/checklist sends it only to the destination you choose through your device’s native sharing or printing tools. Those destinations may have their own privacy practices. The app removes temporary export files after the share or print operation finishes. Copies you save elsewhere remain under your control.</p>
+<p>Import creates a local safety copy before replacing your database. The app retains up to three pre-import safety copies. Trips → Settings → Delete all local data clears the current database content and these safety copies after confirmation. Individual trip deletion does not remove a prior safety copy or an exported file. Operating-system device backups may retain app data according to your device settings. Delete exported copies and device backups separately if needed.</p>
+<h3 id="request-deletion">Request deletion of support or commerce records</h3>
 <p>BagMosaic has no app account to delete. To request deletion of support messages or identifiable commerce records handled for BagMosaic, email <a href="mailto:mosartgames@gmail.com?subject=BagMosaic%20data%20deletion">mosartgames@gmail.com</a> with the subject “BagMosaic data deletion”. Tell us whether your request concerns a support conversation, an Apple purchase or a Google Play purchase. Include the email used for the support conversation or a store order reference if available. Do not send passwords, payment-card details or your packing backup.</p>
-<p>We will confirm what records we can identify, explain any verification needed and process the applicable deletion request with our commerce service provider. Anonymous purchase records may require additional information to identify. Some transaction records may need to be retained for legal, tax, fraud-prevention or store requirements; we will explain any applicable limits. Apple and Google control their own store records, and deleting local app data or requesting deletion from us does not erase those records. A deletion request does not itself cancel or refund a purchase.</p>
-<h2>Support and this website</h2>
+<p>We will confirm what records we can identify, explain any verification needed and process the applicable deletion request with our commerce service provider. Anonymous purchase records may require additional information to identify. Some transaction records may need to be retained for legal, tax, fraud-prevention or store requirements. We will explain any applicable limits. Apple and Google control their own store records, and deleting local app data or requesting deletion from us does not erase those records. A deletion request does not itself cancel or refund a purchase.</p>
+<h3>Support and this website</h3>
 <p>If you email support, we receive your email address and what you choose to include so we can respond. Avoid sensitive content. For privacy questions, contact <a href="mailto:mosartgames@gmail.com">mosartgames@gmail.com</a>.</p>
 <p>This static support site contains no analytics scripts or account form. GitHub Pages hosts it and may process service-request information under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
-<footer>Mosart Games · Updated 17 October 2026</footer>
-</main></body></html>
+<div class="refs"><a href="#top">Back to top</a></div>
+</section>
+<section id="es" lang="es" aria-labelledby="heading-es">
+<h2 id="heading-es">Política de privacidad</h2>
+<small>28 de diciembre de 2026</small>
+<nav class="pages" aria-label="Páginas"><a href="index.html#es">Ayuda</a><a href="privacy.html#es" aria-current="page">Política de privacidad</a><a href="terms.html#es">Condiciones de uso</a></nav>
+<h3>Datos de equipaje</h3>
+<p>BagMosaic guarda nombres y fechas de viajes, viajeros, maletas, artículos, plantillas personales y preferencias en una base de datos local. No envía estos datos a Mosart Games ni a RevenueCat. No utiliza cuenta propia, publicidad, un SDK de análisis de comportamiento ni sincronización en la nube. No solicita acceso a la ubicación, los contactos, la fototeca ni las notificaciones.</p>
+<h3>Compras y datos técnicos</h3>
+<p>El App Store de Apple o Google Play procesa la compra única de su plataforma. RevenueCat verifica las compras y el acceso a Pro. Recibe el historial de compras y un identificador de usuario generado automáticamente. En iOS, el SDK también envía el identificador de Apple para el proveedor cuando está disponible. Las solicitudes incluyen versiones de la app y del SDK, modelo del dispositivo, sistema operativo, idioma, región y tienda. La conexión revela una dirección IP. Puede haber solicitudes al abrir la app aunque no hayas comprado Pro.</p>
+<p>Estos datos sirven para comprobar compras, activar Pro, prevenir fraude y preparar informes de compras. BagMosaic no comunica a RevenueCat nombres de viajeros, datos de viajes, tu correo o la contraseña de la tienda. No usa estos intercambios para publicidad personalizada ni seguimiento publicitario entre apps. No recibimos los datos de tu tarjeta.</p>
+<h3>Exportación, eliminación y conservación</h3>
+<p>Exporta una copia JSON desde Viajes → Ajustes → Copias de seguridad. En Android puedes seleccionar una carpeta del dispositivo. Compartir o imprimir utiliza las herramientas del sistema y la copia llega al destino elegido, que aplica sus propias condiciones de privacidad. La app elimina los archivos temporales de exportación al terminar. Las copias externas se gestionan por separado.</p>
+<p>La app guarda hasta tres copias locales anteriores a una importación. Confirma Viajes → Ajustes → Eliminar todos los datos locales para borrar el contenido actual y esas copias. Borrar un viaje por separado no elimina una copia anterior ni un archivo ya exportado. Las copias de seguridad del dispositivo pueden conservar estos datos según tus ajustes. Elimina las copias del dispositivo y los archivos exportados por separado cuando corresponda.</p>
+<h3>Solicita la eliminación de registros de soporte o compras</h3>
+<p>No hay una cuenta de BagMosaic que eliminar. Para solicitar el borrado de mensajes o registros de compra identificables, escribe a mosartgames@gmail.com con el asunto “BagMosaic data deletion”. Indica si se trata de una conversación, una compra de Apple o una de Google Play. Incluye el correo de la conversación o la referencia del pedido si la tienes. No envíes contraseñas, datos de tarjeta ni copias de equipaje.</p>
+<p>Te confirmaremos qué registros podemos identificar, qué verificación hace falta y tramitaremos la solicitud aplicable con el proveedor de compras. Los registros anónimos pueden requerir información adicional. Te explicaremos si existen límites de conservación por requisitos legales, fiscales, antifraude o de la tienda. Apple y Google gestionan sus propios registros. Eliminar datos locales o pedir un borrado no elimina los registros de la tienda ni cancela o reembolsa una compra.</p>
+<h3>Soporte y web</h3>
+<p>Al escribirnos recibimos tu correo y el contenido del mensaje para responderte. Evita información sensible. Para consultas de privacidad usa la dirección de abajo. La web estática no tiene scripts de análisis ni formularios de cuenta. GitHub Pages puede procesar solicitudes según su declaración de privacidad.</p>
+<div class="refs"><a href="https://policies.google.com/privacy">Privacidad de Google</a><a href="mailto:mosartgames@gmail.com?subject=BagMosaic%20data%20deletion">Solicitar el borrado</a></div>
+<p class="mail"><a href="mailto:mosartgames@gmail.com?subject=BagMosaic">mosartgames@gmail.com</a></p>
+<div class="refs"><a href="https://www.apple.com/legal/privacy/">Privacidad de Apple</a><a href="https://www.revenuecat.com/privacy">Privacidad de RevenueCat</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacidad de GitHub</a></div>
+<div class="refs"><a href="#top">Volver arriba</a></div>
+</section>
+<section id="ca" lang="ca" aria-labelledby="heading-ca">
+<h2 id="heading-ca">Política de privacitat</h2>
+<small>28 de desembre de 2026</small>
+<nav class="pages" aria-label="Pàgines"><a href="index.html#ca">Ajuda</a><a href="privacy.html#ca" aria-current="page">Política de privacitat</a><a href="terms.html#ca">Condicions d’ús</a></nav>
+<h3>Dades d’equipatge</h3>
+<p>BagMosaic desa noms i dates de viatges, viatgers, maletes, articles, plantilles personals i preferències en una base de dades local. No envia aquestes dades a Mosart Games ni a RevenueCat. No utilitza cap compte propi, publicitat, un SDK d’anàlisi de comportament ni sincronització al núvol. No demana accés a la ubicació, els contactes, la fototeca ni les notificacions.</p>
+<h3>Compres i dades tècniques</h3>
+<p>L’App Store d’Apple o Google Play processa la compra única de la seva plataforma. RevenueCat verifica les compres i l’accés a Pro. Rep l’historial de compres i un identificador d’usuari generat automàticament. A iOS, l’SDK també envia l’identificador d’Apple per al proveïdor quan està disponible. Les sol·licituds inclouen versions de l’app i de l’SDK, model del dispositiu, sistema operatiu, idioma, regió i botiga. La connexió mostra una adreça IP. Hi pot haver sol·licituds en obrir l’app encara que no hagis comprat Pro.</p>
+<p>Aquestes dades serveixen per comprovar compres, activar Pro, prevenir frau i preparar informes de compres. BagMosaic no comunica a RevenueCat noms de viatgers, dades de viatges, el correu o la contrasenya de la botiga. No fa servir aquests intercanvis per a publicitat personalitzada ni seguiment publicitari entre apps. No rebem les dades de la targeta.</p>
+<h3>Exportació, supressió i conservació</h3>
+<p>Exporta una còpia JSON des de Viatges → Configuració → Còpies de seguretat. A Android pots seleccionar una carpeta del dispositiu. Compartir o imprimir utilitza les eines del sistema i la còpia arriba a la destinació triada, que aplica les seves condicions de privacitat. L’app elimina els fitxers temporals d’exportació en acabar. Les còpies externes es gestionen per separat.</p>
+<p>L’app desa fins a tres còpies locals anteriors a una importació. Confirma Viatges → Configuració → Eliminar totes les dades locals per esborrar el contingut actual i aquestes còpies. Esborrar un viatge per separat no elimina una còpia anterior ni un fitxer ja exportat. Les còpies de seguretat del dispositiu poden conservar aquestes dades segons la configuració. Elimina les còpies del dispositiu i els fitxers exportats per separat quan calgui.</p>
+<h3>Sol·licita la supressió de registres de suport o compres</h3>
+<p>No hi ha cap compte de BagMosaic per eliminar. Per sol·licitar la supressió de missatges o registres de compra identificables, escriu a mosartgames@gmail.com amb l’assumpte “BagMosaic data deletion”. Indica si es tracta d’una conversa, una compra d’Apple o una de Google Play. Inclou el correu de la conversa o la referència de la comanda si la tens. No enviïs contrasenyes, dades de targeta ni còpies d’equipatge.</p>
+<p>Et confirmarem quins registres podem identificar, quina verificació cal i tramitarem la sol·licitud aplicable amb el proveïdor de compres. Els registres anònims poden requerir informació addicional. T’explicarem si hi ha límits de conservació per requisits legals, fiscals, antifrau o de la botiga. Apple i Google gestionen els seus registres. Eliminar dades locals o demanar-ne la supressió no elimina els registres de la botiga ni cancel·la o reemborsa una compra.</p>
+<h3>Suport i web</h3>
+<p>Quan ens escrius rebem l’adreça i el contingut del missatge per respondre’t. Evita la informació sensible. Per a consultes de privacitat fes servir l’adreça de sota. El web estàtic no té scripts d’anàlisi ni formularis de compte. GitHub Pages pot processar sol·licituds segons la seva declaració de privacitat.</p>
+<div class="refs"><a href="https://policies.google.com/privacy">Privacitat de Google</a><a href="mailto:mosartgames@gmail.com?subject=BagMosaic%20data%20deletion">Sol·licita la supressió</a></div>
+<p class="mail"><a href="mailto:mosartgames@gmail.com?subject=BagMosaic">mosartgames@gmail.com</a></p>
+<div class="refs"><a href="https://www.apple.com/legal/privacy/">Privacitat d’Apple</a><a href="https://www.revenuecat.com/privacy">Privacitat de RevenueCat</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacitat de GitHub</a></div>
+<div class="refs"><a href="#top">Torna a dalt</a></div>
+</section>
+<footer>Mosart Games · <a href="../">All apps</a></footer>
+</main>
+</body>
+</html>
